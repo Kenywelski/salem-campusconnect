@@ -1,0 +1,9 @@
+.dart_tool/
+.idea/
+.widget_preview/
+build/
+coverage/
+test/
+*.iml
+.git
+.gitignore

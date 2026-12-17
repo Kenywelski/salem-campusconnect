@@ -1,0 +1,32 @@
+# OS & IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.iml
+
+# Environment secrets
+backend/.env
+backend/.env.backup
+backend/.env.production
+
+# Backend dependencies & caches
+backend/vendor/
+backend/node_modules/
+backend/public/build/
+backend/public/hot
+backend/public/storage
+backend/storage/*.key
+backend/storage/logs/*.log
+backend/database/*.sqlite
+backend/.phpunit.cache
+backend/.phpunit.result.cache
+
+# Frontend build & caches
+frontend/.dart_tool/
+frontend/.flutter-plugins-dependencies
+frontend/.widget_preview/
+frontend/build/
+frontend/coverage/
+frontend/ios/Flutter/ephemeral/
+frontend/macos/Flutter/ephemeral/
